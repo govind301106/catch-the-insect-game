@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Catch The Insect</title>
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+    <!-- ================= Start Screen ================= -->
+
+    <div class="screen active" id="start-screen">
+
+        <h1>Catch The Insect</h1>
+
+        <button id="start-btn">
+
+            Play Game
+
+        </button>
+
+    </div>
+
+
+    <!-- ================= Select Screen ================= -->
+
+    <div class="screen" id="select-screen">
+
+        <h2>Select Your Insect</h2>
+
+        <div class="insect-list">
+
+            <button class="insect-btn">
+
+                <img src="assets/fly.svg"
+                     alt="Fly">
+
+                <p>Fly</p>
+
+            </button>
+
+            <button class="insect-btn">
+
+                <img src="assets/mosquito.svg"
+                     alt="Mosquito">
+
+                <p>Mosquito</p>
+
+            </button>
+
+            <button class="insect-btn">
+
+                <img src="assets/spider.svg"
+                     alt="Spider">
+
+                <p>Spider</p>
+
+            </button>
+
+            <button class="insect-btn">
+
+                <img src="assets/cockroach.svg"
+                     alt="Roach">
+
+                <p>Roach</p>
+
+            </button>
+
+        </div>
+
+    </div>
+
+
+    <!-- ================= Game Screen ================= -->
+
+    <div class="screen" id="game-screen">
+
+        <div class="hud">
+
+            <h3 id="time">
+
+                Time : 00:00
+
+            </h3>
+
+            <h3 id="score">
+
+                Score : 0
+
+            </h3>
+
+            <button id="end-btn"
+                    class="end-game-btn">
+
+                End Game
+
+            </button>
+
+        </div>
+
+        <div id="game-area"></div>
+
+    </div>
+
+
+    <!-- ================= End Screen ================= -->
+
+    <div class="screen" id="end-screen">
+
+        <h1>Game Over</h1>
+
+        <div class="result">
+
+            <h2 id="final-score">
+
+                Score : 0
+
+            </h2>
+
+            <h2 id="final-time">
+
+                Time : 00:00
+
+            </h2>
+
+        </div>
+
+        <button id="restart-btn">
+
+            Play Again
+
+        </button>
+
+    </div>
+
+    <script src="js/ui.js"></script>
+
+    <script src="js/game.js"></script>
+
+    <script src="js/timer.js"></script>
+
+    <script src="js/insect.js"></script>
+
+    <script src="js/main.js"></script>
+
+</body>
+
+</html>
