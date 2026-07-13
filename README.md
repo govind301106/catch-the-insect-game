@@ -1,3 +1,9 @@
+## 🚀 Live Demo
+
+🎮 **Play the game here:**  
+https://govind301106.github.io/catch-the-insect-game/
+
+
 # 🕹️ Catch the Insect
 
 A retro-style browser arcade game built using **HTML5, CSS3, and JavaScript**. Players catch randomly spawning insects to increase their score while the game becomes progressively more challenging.
